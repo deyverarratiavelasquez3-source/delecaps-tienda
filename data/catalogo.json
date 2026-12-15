@@ -1,1 +1,128 @@
-[]
+[
+  {
+    "id": "1",
+    "nombre": "Hello Kitty Turquesa (Oficial Sanrio)",
+    "precio": 70.0,
+    "foto": "fotos/1.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/1-400.webp 400w, fotos/1-800.webp 800w, fotos/1-900.webp 900w"
+  },
+  {
+    "id": "2",
+    "nombre": "Gorra Soöruz Ocean Protect",
+    "precio": 75.0,
+    "foto": "fotos/2.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/2-400.webp 400w, fotos/2-800.webp 800w, fotos/2-900.webp 900w"
+  },
+  {
+    "id": "3",
+    "nombre": "Gorra Black Clover",
+    "precio": 70.0,
+    "foto": "fotos/3.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/3-400.webp 400w, fotos/3-800.webp 800w, fotos/3-900.webp 900w"
+  },
+  {
+    "id": "4",
+    "nombre": "Gorra Dior (REPLICA)",
+    "precio": 60.0,
+    "foto": "fotos/4.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/4-400.webp 400w, fotos/4-800.webp 800w, fotos/4-900.webp 900w"
+  },
+  {
+    "id": "5",
+    "nombre": "Gorra VEN Deportiva",
+    "precio": 50.0,
+    "foto": "fotos/5.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/5-400.webp 400w, fotos/5-800.webp 800w, fotos/5-900.webp 900w"
+  },
+  {
+    "id": "6",
+    "nombre": "Gorra Local Crowns - Texas",
+    "precio": 50.0,
+    "foto": "fotos/6.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/6-400.webp 400w, fotos/6-800.webp 800w, fotos/6-900.webp 900w"
+  },
+  {
+    "id": "7",
+    "nombre": "Gorra Umbro",
+    "precio": 50.0,
+    "foto": "fotos/7.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/7-400.webp 400w, fotos/7-800.webp 800w, fotos/7-900.webp 900w"
+  },
+  {
+    "id": "8",
+    "nombre": "Gorra NASCAR Celeste",
+    "precio": 50.0,
+    "foto": "fotos/8.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/8-400.webp 400w, fotos/8-800.webp 800w, fotos/8-900.webp 900w"
+  },
+  {
+    "id": "9",
+    "nombre": "Gorra Auburn",
+    "precio": 50.0,
+    "foto": "fotos/9.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/9-400.webp 400w, fotos/9-800.webp 800w, fotos/9-900.webp 900w"
+  },
+  {
+    "id": "10",
+    "nombre": "Gorra SLAM Blanca",
+    "precio": 50.0,
+    "foto": "fotos/10.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/10-400.webp 400w, fotos/10-800.webp 800w, fotos/10-900.webp 900w"
+  },
+  {
+    "id": "11",
+    "nombre": "Gorra CINCH",
+    "precio": 50.0,
+    "foto": "fotos/11.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/11-400.webp 400w, fotos/11-800.webp 800w, fotos/11-900.webp 900w"
+  },
+  {
+    "id": "12",
+    "nombre": "Gorra Pole Position - Tokio",
+    "precio": 50.0,
+    "foto": "fotos/12.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/12-400.webp 400w, fotos/12-800.webp 800w, fotos/12-900.webp 900w"
+  },
+  {
+    "id": "13",
+    "nombre": "Gorra K-Swiss California Classics",
+    "precio": 50.0,
+    "foto": "fotos/13.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/13-400.webp 400w, fotos/13-800.webp 800w, fotos/13-900.webp 900w"
+  },
+  {
+    "id": "14",
+    "nombre": "Gorra Beisbolera",
+    "precio": 50.0,
+    "foto": "fotos/14.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/14-400.webp 400w, fotos/14-800.webp 800w, fotos/14-900.webp 900w"
+  }
+]
