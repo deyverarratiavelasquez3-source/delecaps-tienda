@@ -7,5 +7,14 @@
     "agotado": false,
     "ultimas": true,
     "srcset": "fotos/1-400.webp 400w, fotos/1-800.webp 800w, fotos/1-900.webp 900w"
+  },
+  {
+    "id": "2",
+    "nombre": "Gorra FIFA 2026 para niño",
+    "precio": 75.0,
+    "foto": "fotos/2.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/2-400.webp 400w, fotos/2-800.webp 800w, fotos/2-900.webp 900w"
   }
 ]
