@@ -124,5 +124,365 @@
     "agotado": false,
     "ultimas": true,
     "srcset": "fotos/14-400.webp 400w, fotos/14-800.webp 800w, fotos/14-900.webp 900w"
+  },
+  {
+    "id": "15",
+    "nombre": "Gorra Replay",
+    "precio": 70.0,
+    "foto": "fotos/15.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/15-400.webp 400w, fotos/15-800.webp 800w, fotos/15-1200.webp 1200w"
+  },
+  {
+    "id": "16",
+    "nombre": "Gorra Tall Ships Trading Co (Anclas)",
+    "precio": 50.0,
+    "foto": "fotos/16.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/16-400.webp 400w, fotos/16-800.webp 800w, fotos/16-900.webp 900w"
+  },
+  {
+    "id": "17",
+    "nombre": "Gorra Negra Deportiva",
+    "precio": 50.0,
+    "foto": "fotos/17.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/17-400.webp 400w, fotos/17-800.webp 800w, fotos/17-900.webp 900w"
+  },
+  {
+    "id": "18",
+    "nombre": "Gorra Katin Verde Oliva",
+    "precio": 80.0,
+    "foto": "fotos/18.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/18-400.webp 400w, fotos/18-800.webp 800w, fotos/18-900.webp 900w"
+  },
+  {
+    "id": "19",
+    "nombre": "Gorra Cuadro Camuflada",
+    "precio": 50.0,
+    "foto": "fotos/19.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/19-400.webp 400w, fotos/19-800.webp 800w, fotos/19-900.webp 900w"
+  },
+  {
+    "id": "20",
+    "nombre": "Gorra Mississippi State",
+    "precio": 50.0,
+    "foto": "fotos/20.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/20-400.webp 400w, fotos/20-800.webp 800w, fotos/20-900.webp 900w"
+  },
+  {
+    "id": "21",
+    "nombre": "Gorra Quest - TeeUp Blanca",
+    "precio": 50.0,
+    "foto": "fotos/21.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/21-400.webp 400w, fotos/21-800.webp 800w, fotos/21-900.webp 900w"
+  },
+  {
+    "id": "22",
+    "nombre": "Gorra Ajuria Lawyers",
+    "precio": 50.0,
+    "foto": "fotos/22.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/22-400.webp 400w, fotos/22-800.webp 800w, fotos/22-900.webp 900w"
+  },
+  {
+    "id": "23",
+    "nombre": "Gorra Red Maple Canadá",
+    "precio": 50.0,
+    "foto": "fotos/23.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/23-400.webp 400w, fotos/23-800.webp 800w, fotos/23-900.webp 900w"
+  },
+  {
+    "id": "24",
+    "nombre": "Gorra Comme Des Loups",
+    "precio": 80.0,
+    "foto": "fotos/24.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/24-400.webp 400w, fotos/24-800.webp 800w, fotos/24-900.webp 900w"
+  },
+  {
+    "id": "25",
+    "nombre": "Gorra Leopard L-Flex Gris",
+    "precio": 50.0,
+    "foto": "fotos/25.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/25-400.webp 400w, fotos/25-800.webp 800w, fotos/25-900.webp 900w"
+  },
+  {
+    "id": "26",
+    "nombre": "Gorra Leopard L-Flex Gris (etiqueta metalica)",
+    "precio": 50.0,
+    "foto": "fotos/26.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/26-400.webp 400w, fotos/26-800.webp 800w, fotos/26-900.webp 900w"
+  },
+  {
+    "id": "27",
+    "nombre": "Gorra Big Bear Trading Co. - Tall Ships",
+    "precio": 75.0,
+    "foto": "fotos/27.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/27-400.webp 400w, fotos/27-800.webp 800w, fotos/27-900.webp 900w"
+  },
+  {
+    "id": "28",
+    "nombre": "Gorra Big Star",
+    "precio": 50.0,
+    "foto": "fotos/28.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/28-400.webp 400w, fotos/28-800.webp 800w, fotos/28-900.webp 900w"
+  },
+  {
+    "id": "29",
+    "nombre": "Gorra Psycho Bunny Negra",
+    "precio": 80.0,
+    "foto": "fotos/29.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/29-400.webp 400w, fotos/29-800.webp 800w, fotos/29-900.webp 900w"
+  },
+  {
+    "id": "30",
+    "nombre": "Gorra Toad (Oficial Nintendo)",
+    "precio": 90.0,
+    "foto": "fotos/30.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/30-400.webp 400w, fotos/30-800.webp 800w, fotos/30-900.webp 900w"
+  },
+  {
+    "id": "31",
+    "nombre": "Gorra Levelwear Blanca",
+    "precio": 70.0,
+    "foto": "fotos/31.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/31-400.webp 400w, fotos/31-800.webp 800w, fotos/31-900.webp 900w"
+  },
+  {
+    "id": "32",
+    "nombre": "Gorra Mise Au Green 86",
+    "precio": 50.0,
+    "foto": "fotos/32.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/32-400.webp 400w, fotos/32-800.webp 800w, fotos/32-900.webp 900w"
+  },
+  {
+    "id": "33",
+    "nombre": "Gorra Hello Kitty Blanca (Oficial Sanrio)",
+    "precio": 70.0,
+    "foto": "fotos/33.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/33-400.webp 400w, fotos/33-800.webp 800w, fotos/33-900.webp 900w"
+  },
+  {
+    "id": "34",
+    "nombre": "Gorra Kuromi Lila (Oificial Sanrio)",
+    "precio": 70.0,
+    "foto": "fotos/34.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/34-400.webp 400w, fotos/34-800.webp 800w, fotos/34-900.webp 900w"
+  },
+  {
+    "id": "35",
+    "nombre": "Gorra Paris Gris",
+    "precio": 50.0,
+    "foto": "fotos/35.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/35-400.webp 400w, fotos/35-800.webp 800w, fotos/35-900.webp 900w"
+  },
+  {
+    "id": "36",
+    "nombre": "Gorra SetCo Deportiva",
+    "precio": 50.0,
+    "foto": "fotos/36.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/36-400.webp 400w, fotos/36-800.webp 800w, fotos/36-900.webp 900w"
+  },
+  {
+    "id": "37",
+    "nombre": "Gorra Field Club - Barco",
+    "precio": 75.0,
+    "foto": "fotos/37.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/37-400.webp 400w, fotos/37-800.webp 800w, fotos/37-900.webp 900w"
+  },
+  {
+    "id": "38",
+    "nombre": "Gorra Black Cover Verde Neón Trébol",
+    "precio": 70.0,
+    "foto": "fotos/38.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/38-400.webp 400w, fotos/38-800.webp 800w, fotos/38-900.webp 900w"
+  },
+  {
+    "id": "39",
+    "nombre": "Gorra FIFA World Cup 2026 (Para Niño)",
+    "precio": 75.0,
+    "foto": "fotos/39.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/39-400.webp 400w, fotos/39-800.webp 800w, fotos/39-900.webp 900w"
+  },
+  {
+    "id": "40",
+    "nombre": "Gorra Marino Madi",
+    "precio": 40.0,
+    "foto": "fotos/40.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/40-400.webp 400w, fotos/40-800.webp 800w, fotos/40-900.webp 900w"
+  },
+  {
+    "id": "41",
+    "nombre": "Gorra FBW Reutlingen - Atlantis",
+    "precio": 40.0,
+    "foto": "fotos/41.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/41-400.webp 400w, fotos/41-800.webp 800w, fotos/41-900.webp 900w"
+  },
+  {
+    "id": "42",
+    "nombre": "Gorra Bobatime",
+    "precio": 40.0,
+    "foto": "fotos/42.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/42-400.webp 400w, fotos/42-800.webp 800w, fotos/42-900.webp 900w"
+  },
+  {
+    "id": "43",
+    "nombre": "Gorra LA BREA",
+    "precio": 40.0,
+    "foto": "fotos/43.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/43-400.webp 400w, fotos/43-800.webp 800w, fotos/43-900.webp 900w"
+  },
+  {
+    "id": "44",
+    "nombre": "Gorra Vegas Golden Knights (Replica)",
+    "precio": 60.0,
+    "foto": "fotos/44.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/44-400.webp 400w, fotos/44-800.webp 800w, fotos/44-900.webp 900w"
+  },
+  {
+    "id": "45",
+    "nombre": "Gorra Aulp",
+    "precio": 80.0,
+    "foto": "fotos/45.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/45-400.webp 400w, fotos/45-800.webp 800w, fotos/45-900.webp 900w"
+  },
+  {
+    "id": "46",
+    "nombre": "Gorra Texas Longhorns",
+    "precio": 40.0,
+    "foto": "fotos/46.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/46-400.webp 400w, fotos/46-800.webp 800w, fotos/46-900.webp 900w"
+  },
+  {
+    "id": "47",
+    "nombre": "Gorra Chichén Itzá Yucatán - GRDA",
+    "precio": 40.0,
+    "foto": "fotos/47.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/47-400.webp 400w, fotos/47-800.webp 800w, fotos/47-900.webp 900w"
+  },
+  {
+    "id": "48",
+    "nombre": "Gorra Québec Canada",
+    "precio": 40.0,
+    "foto": "fotos/48.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/48-400.webp 400w, fotos/48-800.webp 800w, fotos/48-900.webp 900w"
+  },
+  {
+    "id": "49",
+    "nombre": "Gorra Pamic",
+    "precio": 40.0,
+    "foto": "fotos/49.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/49-400.webp 400w, fotos/49-800.webp 800w, fotos/49-900.webp 900w"
+  },
+  {
+    "id": "50",
+    "nombre": "Gorra Rigi",
+    "precio": 40.0,
+    "foto": "fotos/50.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/50-400.webp 400w, fotos/50-800.webp 800w, fotos/50-900.webp 900w"
+  },
+  {
+    "id": "51",
+    "nombre": "Gorra Safari CMC",
+    "precio": 40.0,
+    "foto": "fotos/51.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/51-400.webp 400w, fotos/51-800.webp 800w, fotos/51-900.webp 900w"
+  },
+  {
+    "id": "52",
+    "nombre": "Gorra HimmerLand",
+    "precio": 40.0,
+    "foto": "fotos/52.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/52-400.webp 400w, fotos/52-800.webp 800w, fotos/52-900.webp 900w"
+  },
+  {
+    "id": "53",
+    "nombre": "Gorra Italiana Azul",
+    "precio": 50.0,
+    "foto": "fotos/53.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/53-400.webp 400w, fotos/53-800.webp 800w, fotos/53-900.webp 900w"
+  },
+  {
+    "id": "54",
+    "nombre": "Gorra Italiana Verdosa",
+    "precio": 50.0,
+    "foto": "fotos/54.jpg",
+    "agotado": false,
+    "ultimas": true,
+    "srcset": "fotos/54-400.webp 400w, fotos/54-800.webp 800w, fotos/54-900.webp 900w"
   }
 ]
