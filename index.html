@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DeleCaps · Tienda de gorras</title>
+<meta name="description" content="Tienda de gorras. Elige la tuya y pídela por WhatsApp.">
+<meta name="theme-color" content="#2d4bff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DeleCaps">
+<meta property="og:title" content="DeleCaps · Solo gorras">
+<meta property="og:description" content="Elige tu gorra y pídela directo por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧢%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="preload" href="data/catalogo.json" as="fetch" crossorigin>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="./">DeleCaps</a>
+    <nav><a href="#catalogo">Gorras</a><a href="#contacto">Contacto</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1><span>Solo</span><span>gorras.</span></h1>
+    <p>Toca la que te guste y te llevamos directo a WhatsApp para pedirla.</p>
+    <a class="btn" href="#catalogo">Ver gorras</a>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+  <section class="catalog wrap" id="catalogo">
+    <h2>Gorras disponibles</h2>
+    <div class="grid" id="grid"><p class="empty">Cargando…</p></div>
+    <noscript><p class="empty">Activa JavaScript para ver el catálogo.</p></noscript>
+  </section>
+</main>
+
+<footer id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>¿Dudas? Escríbenos.</h2>
+      <p>Respondemos por WhatsApp.</p>
+    </div>
+    <a class="btn" id="wa-main" href="#">Escribir por WhatsApp</a>
+  </div>
+</footer>
+<dialog id="visor" aria-label="Foto de la gorra">
+  <button class="x" type="button" data-cerrar aria-label="Cerrar">&times;</button>
+  <figure>
+    <img id="visor-img" alt="" decoding="async">
+    <figcaption>
+      <div><strong id="visor-nombre"></strong><br><span id="visor-precio"></span></div>
+      <a class="btn" id="visor-wa" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+    </figcaption>
+  </figure>
+</dialog>
+<script src="js/app.js" defer></script>
+</body>
+</html>
